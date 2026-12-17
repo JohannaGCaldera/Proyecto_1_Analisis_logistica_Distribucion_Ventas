@@ -1,10 +1,10 @@
 # Análisis de Logística y Distribución de Ventas
 
-En este proyecto se limpian datos brutos para poder responder posteriormente a preguntas específicas de análisis logístico, distribución comercial y gestión de ventas, utilizando **SQL** y **Power BI**.
+En este proyecto se limpian datos brutos para poder responder posteriormente a preguntas específicas de análisis logístico, distribución comercial y gestión de ventas, utilizando **SQL** y **Power BI**
 
 ## Resumen Ejecutivo
 
-El proyecto transforma registros sin procesar de ventas y distribución en información estratégica necesaria para la toma de decisiones. Se reestructuran los datos y se limpian las tablas mediante SQL (`Limpieza\_distribucion\_mapa.sql`). Se ha trabajado a base de preguntas preestablecidas facilitadas por parte de los responsables del negocio, siguiendo una estructura que combina vistas analíticas en SQL y su conexión a un panel interactivo de Power BI. A través de este flujo se han evaluado motores de ingresos, mercados y ventas, crecimiento interanual (2025 - 2026) y dependencia de proveedores.
+El proyecto transforma registros sin procesar de ventas y distribución en información estratégica necesaria para la toma de decisiones. Se reestructuran los datos y se limpian las tablas mediante SQL (distribucion_mapa_limpio.csv representa el achivo de datos ya limpio). Se ha trabajado a base de preguntas preestablecidas facilitadas por parte de los responsables del negocio, siguiendo una estructura que combina vistas analíticas en SQL y su conexión a un panel interactivo de Power BI. A través de este flujo se han evaluado motores de ingresos, mercados y ventas, crecimiento interanual (2025 - 2026) y dependencia de proveedores.
 
 ## Vista Previa del Dashboard
 
